@@ -24,3 +24,63 @@ What I observed:
 
 \- The new README commit from GitHub was not visible in my local repository.
 
+
+
+**GITHUB BASICS**
+
+
+
+1\. What is GitHub?
+
+
+
+GitHub is an online platform where developers store, manage and share their code and projects.
+
+
+
+2\. What is a Remote Repository?
+
+
+
+A remote repository is a project repository stored online on GitHub. It allows me to access and share my project.
+
+
+
+3\. What does Git Clone do?
+
+
+
+The "git clone" command copies a remote repository from GitHub to my local computer.
+
+
+
+Example: "git clone URL"
+
+
+
+4\. What does Git Push do?
+
+
+
+The "git push" command uploads my local committed changes to GitHub.
+
+
+
+Example: "git push origin main"
+
+
+
+5\. Difference Between Git and GitHub
+
+
+
+Git is a version control system that tracks changes in files.
+
+
+
+GitHub is an online platform that hosts Git repositories and helps developers collaborate.
+
+
+
+What I learned: Git manages version history, while GitHub stores repositories online and makes collaboration easier.
+
